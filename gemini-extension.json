@@ -1,0 +1,11 @@
+{
+  "name": "qex",
+  "version": "1.0.0",
+  "description": "Dynamic QR codes: create codes whose link you can change later, and read scan analytics.",
+  "mcpServers": {
+    "qex": {
+      "httpUrl": "https://qexqr.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
